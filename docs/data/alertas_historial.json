@@ -1,5 +1,32 @@
 [
  {
+  "id": "50e4d5f8ace0",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Sarmiento",
+   "Albardón",
+   "Pocito",
+   "Rawson",
+   "Chimbas",
+   "9 de Julio",
+   "Rivadavia",
+   "Capital",
+   "Caucete",
+   "Valle Fértil",
+   "25 de Mayo",
+   "Angaco",
+   "San Martín",
+   "Jáchal",
+   "Santa Lucía"
+  ],
+  "desde": "2026-12-01T21:00:00-03:00",
+  "hasta": "2026-12-02T08:59:59-03:00",
+  "emitida": "2026-11-30T18:50-03:00"
+ },
+ {
   "id": "9ebcbe0b719b",
   "fuente": "Lluvia",
   "oficial": false,
