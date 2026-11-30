@@ -1,5 +1,18 @@
 [
  {
+  "id": "9ebcbe0b719b",
+  "fuente": "Lluvia",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Lluvia intensa pronosticada para el 2 dic 2026",
+  "zonas": [
+   "Media Agua (Sarmiento)"
+  ],
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "emitida": "2026-11-30T01:01-03:00"
+ },
+ {
   "id": "9c289823e594",
   "fuente": "Lluvia",
   "oficial": false,
