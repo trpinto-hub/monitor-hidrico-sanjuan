@@ -1,5 +1,21 @@
 [
  {
+  "id": "95eca027d26b",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Jáchal",
+   "Valle Fértil",
+   "Angaco",
+   "Albardón"
+  ],
+  "desde": "2026-12-02T03:00:00-03:00",
+  "hasta": "2026-12-02T08:59:59-03:00",
+  "emitida": "2026-12-01T16:51-03:00"
+ },
+ {
   "id": "50e4d5f8ace0",
   "fuente": "SMN",
   "oficial": true,
