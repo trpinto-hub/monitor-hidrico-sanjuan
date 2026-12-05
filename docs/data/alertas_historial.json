@@ -1,5 +1,31 @@
 [
  {
+  "id": "74f5eb44f7c9",
+  "fuente": "Embalse",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Dique Los Caracoles: crecimiento rápido del espejo de agua",
+  "zonas": [
+   "Ullum / Zonda"
+  ],
+  "desde": "2026-12-05",
+  "hasta": null,
+  "emitida": "2026-12-05T18:42-03:00"
+ },
+ {
+  "id": "2ea5e42d2c32",
+  "fuente": "Embalse",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Dique Punta Negra: crecimiento rápido del espejo de agua",
+  "zonas": [
+   "Ullum / Zonda"
+  ],
+  "desde": "2026-12-05",
+  "hasta": null,
+  "emitida": "2026-12-05T18:42-03:00"
+ },
+ {
   "id": "e95aa349c1e4",
   "fuente": "SMN",
   "oficial": true,
