@@ -1,5 +1,18 @@
 [
  {
+  "id": "186e6caa786a",
+  "fuente": "Lluvia",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Lluvia intensa pronosticada para el 8 dic 2026",
+  "zonas": [
+   "Los Berros (Sarmiento)"
+  ],
+  "desde": "2026-12-08",
+  "hasta": "2026-12-08",
+  "emitida": "2026-12-07T16:00-03:00"
+ },
+ {
   "id": "74f5eb44f7c9",
   "fuente": "Embalse",
   "oficial": false,
