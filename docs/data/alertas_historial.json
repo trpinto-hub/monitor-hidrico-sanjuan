@@ -1,5 +1,18 @@
 [
  {
+  "id": "fb2b48579a6d",
+  "fuente": "Lluvia",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Lluvia intensa pronosticada para el 10 dic 2026",
+  "zonas": [
+   "San Agustín de Valle Fértil"
+  ],
+  "desde": "2026-12-10",
+  "hasta": "2026-12-10",
+  "emitida": "2026-12-08T18:51-03:00"
+ },
+ {
   "id": "186e6caa786a",
   "fuente": "Lluvia",
   "oficial": false,
