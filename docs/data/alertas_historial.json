@@ -1,5 +1,80 @@
 [
  {
+  "id": "dbd50a2a27dd",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento zonda",
+  "zonas": [
+   "Ullum",
+   "Zonda",
+   "Calingasta",
+   "Sarmiento",
+   "Rivadavia",
+   "Albardón",
+   "Pocito",
+   "Chimbas",
+   "Iglesia",
+   "Jáchal"
+  ],
+  "desde": "2026-12-12T15:00:00-03:00",
+  "hasta": "2026-12-13T02:59:59-03:00",
+  "emitida": "2026-12-11T13:28-03:00"
+ },
+ {
+  "id": "48b6bcaf64c9",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda",
+   "Ullum"
+  ],
+  "desde": "2026-12-12T15:00:00-03:00",
+  "hasta": "2026-12-13T02:59:59-03:00",
+  "emitida": "2026-12-11T13:28-03:00"
+ },
+ {
+  "id": "814dc99c6179",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Nevadas",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda",
+   "Ullum"
+  ],
+  "desde": "2026-12-11T15:00:00-03:00",
+  "hasta": "2026-12-12T14:59:59-03:00",
+  "emitida": "2026-12-11T13:28-03:00"
+ },
+ {
+  "id": "97d252673b2e",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Tormentas",
+  "zonas": [
+   "Caucete",
+   "Valle Fértil",
+   "25 de Mayo",
+   "Angaco",
+   "San Martín",
+   "Jáchal",
+   "9 de Julio",
+   "Albardón",
+   "Santa Lucía"
+  ],
+  "desde": "2026-12-11T15:00:00-03:00",
+  "hasta": "2026-12-13T02:59:59-03:00",
+  "emitida": "2026-12-11T13:28-03:00"
+ },
+ {
   "id": "c91a1dbce909",
   "fuente": "Lluvia",
   "oficial": false,
