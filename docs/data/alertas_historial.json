@@ -1,5 +1,21 @@
 [
  {
+  "id": "f4c88fdf5b3c",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda",
+   "Ullum"
+  ],
+  "desde": "2026-12-13T03:21:42-03:00",
+  "hasta": "2026-12-13T20:59:59-03:00",
+  "emitida": "2026-12-13T01:43-03:00"
+ },
+ {
   "id": "9e9941e26d98",
   "fuente": "SMN",
   "oficial": true,
