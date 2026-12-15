@@ -1,5 +1,18 @@
 [
  {
+  "id": "7b6552833178",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río Castaño — Villa Nueva (Calingasta): crecida estimada",
+  "zonas": [
+   "Villa Nueva (Calingasta)"
+  ],
+  "desde": "2026-12-15",
+  "hasta": "2026-12-22",
+  "emitida": "2026-12-15T08:52-03:00"
+ },
+ {
   "id": "f4c88fdf5b3c",
   "fuente": "SMN",
   "oficial": true,
