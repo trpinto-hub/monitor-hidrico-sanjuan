@@ -1,5 +1,31 @@
 [
  {
+  "id": "0a8c36687dcf",
+  "fuente": "Embalse",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Dique Punta Negra: espejo de agua cerca del máximo observado",
+  "zonas": [
+   "Ullum / Zonda"
+  ],
+  "desde": "2026-12-15",
+  "hasta": null,
+  "emitida": "2026-12-16T02:40-03:00"
+ },
+ {
+  "id": "6a3cebe3681a",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "naranja",
+  "titulo": "Río Castaño — Villa Nueva (Calingasta): crecida estimada",
+  "zonas": [
+   "Villa Nueva (Calingasta)"
+  ],
+  "desde": "2026-12-16",
+  "hasta": "2026-12-23",
+  "emitida": "2026-12-16T02:40-03:00"
+ },
+ {
   "id": "7b6552833178",
   "fuente": "Río",
   "oficial": false,
