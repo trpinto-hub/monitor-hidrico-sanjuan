@@ -1,5 +1,46 @@
 [
  {
+  "id": "32b7f52626e7",
+  "fuente": "Embalse",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Dique San Agustín: crecimiento rápido del espejo de agua",
+  "zonas": [
+   "Valle Fértil"
+  ],
+  "desde": "2026-12-17",
+  "hasta": null,
+  "emitida": "2026-12-17T21:16-03:00"
+ },
+ {
+  "id": "37ce5ec0f494",
+  "fuente": "Embalse",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Dique de Ullum: crecimiento rápido del espejo de agua",
+  "zonas": [
+   "Ullum / Zonda"
+  ],
+  "desde": "2026-12-15",
+  "hasta": null,
+  "emitida": "2026-12-17T21:16-03:00"
+ },
+ {
+  "id": "42ad41368f80",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Nevadas",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda"
+  ],
+  "desde": "2026-12-17T21:09:52-03:00",
+  "hasta": "2026-12-18T02:59:59-03:00",
+  "emitida": "2026-12-17T21:16-03:00"
+ },
+ {
   "id": "0a8c36687dcf",
   "fuente": "Embalse",
   "oficial": false,
