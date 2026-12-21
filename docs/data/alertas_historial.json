@@ -1,5 +1,31 @@
 [
  {
+  "id": "2df0cbaac144",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río San Juan — Ingreso a Los Caracoles: crecida estimada",
+  "zonas": [
+   "Ingreso a Los Caracoles"
+  ],
+  "desde": "2026-12-21",
+  "hasta": "2026-12-28",
+  "emitida": "2026-12-21T01:29-03:00"
+ },
+ {
+  "id": "4ad40425af4f",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "naranja",
+  "titulo": "Río Castaño — Villa Nueva (Calingasta): crecida estimada",
+  "zonas": [
+   "Villa Nueva (Calingasta)"
+  ],
+  "desde": "2026-12-21",
+  "hasta": "2026-12-28",
+  "emitida": "2026-12-21T01:29-03:00"
+ },
+ {
   "id": "113ee0618b00",
   "fuente": "SMN",
   "oficial": true,
