@@ -1,5 +1,19 @@
 [
  {
+  "id": "e0d35cbadaeb",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Tormentas",
+  "zonas": [
+   "Valle Fértil",
+   "Caucete"
+  ],
+  "desde": "2026-12-23T03:00:00-03:00",
+  "hasta": "2026-12-24T08:59:59-03:00",
+  "emitida": "2026-12-22T22:06-03:00"
+ },
+ {
   "id": "9b9e2167e4ff",
   "fuente": "SMN",
   "oficial": true,
