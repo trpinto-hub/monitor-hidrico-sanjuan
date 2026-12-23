@@ -1,5 +1,67 @@
 [
  {
+  "id": "4b9e768e962c",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río Jáchal — San José de Jáchal: crecida estimada",
+  "zonas": [
+   "San José de Jáchal"
+  ],
+  "desde": "2026-12-23",
+  "hasta": "2026-12-30",
+  "emitida": "2026-12-23T15:46-03:00"
+ },
+ {
+  "id": "6e0861635727",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento zonda",
+  "zonas": [
+   "Ullum",
+   "Zonda",
+   "Calingasta",
+   "Sarmiento",
+   "Rivadavia",
+   "Albardón",
+   "Pocito",
+   "Chimbas"
+  ],
+  "desde": "2026-12-23T15:00:00-03:00",
+  "hasta": "2026-12-25T02:59:59-03:00",
+  "emitida": "2026-12-23T15:46-03:00"
+ },
+ {
+  "id": "d9bfb8cf5cab",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda",
+   "Ullum"
+  ],
+  "desde": "2026-12-23T15:00:00-03:00",
+  "hasta": "2026-12-25T02:59:59-03:00",
+  "emitida": "2026-12-23T15:46-03:00"
+ },
+ {
+  "id": "55949b6c5d04",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "rojo",
+  "titulo": "Río Castaño — Villa Nueva (Calingasta): crecida estimada",
+  "zonas": [
+   "Villa Nueva (Calingasta)"
+  ],
+  "desde": "2026-12-23",
+  "hasta": "2026-12-30",
+  "emitida": "2026-12-23T15:46-03:00"
+ },
+ {
   "id": "e0d35cbadaeb",
   "fuente": "SMN",
   "oficial": true,
