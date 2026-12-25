@@ -1,5 +1,23 @@
 [
  {
+  "id": "972c810f7c47",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Calingasta",
+   "Iglesia",
+   "Zonda",
+   "Ullum",
+   "Valle Fértil",
+   "Caucete"
+  ],
+  "desde": "2026-12-25T15:00:00-03:00",
+  "hasta": "2026-12-26T08:59:59-03:00",
+  "emitida": "2026-12-24T22:07-03:00"
+ },
+ {
   "id": "cc8c79eb7098",
   "fuente": "SMN",
   "oficial": true,
