@@ -1,5 +1,19 @@
 [
  {
+  "id": "cbfa54982383",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Valle Fértil",
+   "Caucete"
+  ],
+  "desde": "2026-12-26T06:45:58-03:00",
+  "hasta": "2026-12-26T08:59:59-03:00",
+  "emitida": "2026-12-26T06:30-03:00"
+ },
+ {
   "id": "07f2b6bf64b5",
   "fuente": "SMN",
   "oficial": true,
