@@ -1,5 +1,84 @@
 [
  {
+  "id": "1de7e7311fd1",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río Jáchal — San José de Jáchal: crecida estimada",
+  "zonas": [
+   "San José de Jáchal"
+  ],
+  "desde": "2026-12-28",
+  "hasta": "2027-01-04",
+  "emitida": "2026-12-28T07:57-03:00"
+ },
+ {
+  "id": "f995c2bf9ef6",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río Los Patos — Barreal (Calingasta): crecida estimada",
+  "zonas": [
+   "Barreal (Calingasta)"
+  ],
+  "desde": "2026-12-28",
+  "hasta": "2027-01-04",
+  "emitida": "2026-12-28T07:57-03:00"
+ },
+ {
+  "id": "6a28b62faa74",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "amarillo",
+  "titulo": "Río San Juan — Ingreso a Los Caracoles: crecida estimada",
+  "zonas": [
+   "Ingreso a Los Caracoles"
+  ],
+  "desde": "2026-12-28",
+  "hasta": "2027-01-04",
+  "emitida": "2026-12-28T07:57-03:00"
+ },
+ {
+  "id": "ab095815d2b5",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Viento",
+  "zonas": [
+   "Caucete",
+   "Valle Fértil",
+   "25 de Mayo",
+   "Angaco",
+   "San Martín",
+   "Jáchal",
+   "9 de Julio",
+   "Albardón",
+   "Santa Lucía",
+   "Sarmiento",
+   "Pocito",
+   "Rawson",
+   "Chimbas",
+   "Rivadavia",
+   "Capital"
+  ],
+  "desde": "2026-12-30T09:00:00-03:00",
+  "hasta": "2026-12-30T20:59:59-03:00",
+  "emitida": "2026-12-28T07:57-03:00"
+ },
+ {
+  "id": "0a4caea46e2a",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "rojo",
+  "titulo": "Río Castaño — Villa Nueva (Calingasta): crecida estimada",
+  "zonas": [
+   "Villa Nueva (Calingasta)"
+  ],
+  "desde": "2026-12-28",
+  "hasta": "2027-01-03",
+  "emitida": "2026-12-28T07:57-03:00"
+ },
+ {
   "id": "cbfa54982383",
   "fuente": "SMN",
   "oficial": true,
