@@ -1,5 +1,53 @@
 [
  {
+  "id": "0b9713f0d85b",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "amarillo",
+  "titulo": "Alerta SMN: Tormentas",
+  "zonas": [
+   "Caucete",
+   "Valle Fértil",
+   "25 de Mayo",
+   "Angaco",
+   "San Martín",
+   "Jáchal",
+   "9 de Julio",
+   "Albardón",
+   "Santa Lucía"
+  ],
+  "desde": "2026-12-29T22:56:30-03:00",
+  "hasta": "2026-12-30T08:59:59-03:00",
+  "emitida": "2026-12-29T20:12-03:00"
+ },
+ {
+  "id": "a6ea6574b036",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "naranja",
+  "titulo": "Alerta SMN: Tormentas",
+  "zonas": [
+   "Valle Fértil",
+   "Caucete"
+  ],
+  "desde": "2026-12-29T22:56:30-03:00",
+  "hasta": "2026-12-30T02:59:59-03:00",
+  "emitida": "2026-12-29T20:12-03:00"
+ },
+ {
+  "id": "c1c23cea3f59",
+  "fuente": "SMN",
+  "oficial": true,
+  "nivel": "naranja",
+  "titulo": "Aviso a muy corto plazo: Tormentas fuertes",
+  "zonas": [
+   "Valle Fertil"
+  ],
+  "desde": "",
+  "hasta": "2026-12-30T00:41:00-03:00",
+  "emitida": "2026-12-29T20:12-03:00"
+ },
+ {
   "id": "f4c338ff2ae6",
   "fuente": "Río",
   "oficial": false,
