@@ -1,5 +1,18 @@
 [
  {
+  "id": "f4c338ff2ae6",
+  "fuente": "Río",
+  "oficial": false,
+  "nivel": "naranja",
+  "titulo": "Río San Juan — Ingreso a Los Caracoles: crecida estimada",
+  "zonas": [
+   "Ingreso a Los Caracoles"
+  ],
+  "desde": "2026-12-29",
+  "hasta": "2027-01-04",
+  "emitida": "2026-12-29T13:59-03:00"
+ },
+ {
   "id": "1de7e7311fd1",
   "fuente": "Río",
   "oficial": false,
